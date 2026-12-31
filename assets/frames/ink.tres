@@ -1,0 +1,807 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/sprites/ink/drift.png" id="drift"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ink/swell.png" id="swell"]
+
+[sub_resource type="AtlasTexture" id="drift_0"]
+atlas = ExtResource("drift")
+region = Rect2(0, 0, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_1"]
+atlas = ExtResource("drift")
+region = Rect2(144, 0, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_2"]
+atlas = ExtResource("drift")
+region = Rect2(288, 0, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_3"]
+atlas = ExtResource("drift")
+region = Rect2(432, 0, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_4"]
+atlas = ExtResource("drift")
+region = Rect2(576, 0, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_5"]
+atlas = ExtResource("drift")
+region = Rect2(720, 0, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_6"]
+atlas = ExtResource("drift")
+region = Rect2(864, 0, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_7"]
+atlas = ExtResource("drift")
+region = Rect2(1008, 0, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_8"]
+atlas = ExtResource("drift")
+region = Rect2(1152, 0, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_9"]
+atlas = ExtResource("drift")
+region = Rect2(1296, 0, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_10"]
+atlas = ExtResource("drift")
+region = Rect2(0, 144, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_11"]
+atlas = ExtResource("drift")
+region = Rect2(144, 144, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_12"]
+atlas = ExtResource("drift")
+region = Rect2(288, 144, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_13"]
+atlas = ExtResource("drift")
+region = Rect2(432, 144, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_14"]
+atlas = ExtResource("drift")
+region = Rect2(576, 144, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_15"]
+atlas = ExtResource("drift")
+region = Rect2(720, 144, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_16"]
+atlas = ExtResource("drift")
+region = Rect2(864, 144, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_17"]
+atlas = ExtResource("drift")
+region = Rect2(1008, 144, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_18"]
+atlas = ExtResource("drift")
+region = Rect2(1152, 144, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_19"]
+atlas = ExtResource("drift")
+region = Rect2(1296, 144, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_20"]
+atlas = ExtResource("drift")
+region = Rect2(0, 288, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_21"]
+atlas = ExtResource("drift")
+region = Rect2(144, 288, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_22"]
+atlas = ExtResource("drift")
+region = Rect2(288, 288, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_23"]
+atlas = ExtResource("drift")
+region = Rect2(432, 288, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_24"]
+atlas = ExtResource("drift")
+region = Rect2(576, 288, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_25"]
+atlas = ExtResource("drift")
+region = Rect2(720, 288, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_26"]
+atlas = ExtResource("drift")
+region = Rect2(864, 288, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_27"]
+atlas = ExtResource("drift")
+region = Rect2(1008, 288, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_28"]
+atlas = ExtResource("drift")
+region = Rect2(1152, 288, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_29"]
+atlas = ExtResource("drift")
+region = Rect2(1296, 288, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_30"]
+atlas = ExtResource("drift")
+region = Rect2(0, 432, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_31"]
+atlas = ExtResource("drift")
+region = Rect2(144, 432, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_32"]
+atlas = ExtResource("drift")
+region = Rect2(288, 432, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_33"]
+atlas = ExtResource("drift")
+region = Rect2(432, 432, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_34"]
+atlas = ExtResource("drift")
+region = Rect2(576, 432, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_35"]
+atlas = ExtResource("drift")
+region = Rect2(720, 432, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_36"]
+atlas = ExtResource("drift")
+region = Rect2(864, 432, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_37"]
+atlas = ExtResource("drift")
+region = Rect2(1008, 432, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_38"]
+atlas = ExtResource("drift")
+region = Rect2(1152, 432, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_39"]
+atlas = ExtResource("drift")
+region = Rect2(1296, 432, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_40"]
+atlas = ExtResource("drift")
+region = Rect2(0, 576, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_41"]
+atlas = ExtResource("drift")
+region = Rect2(144, 576, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_42"]
+atlas = ExtResource("drift")
+region = Rect2(288, 576, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_43"]
+atlas = ExtResource("drift")
+region = Rect2(432, 576, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_44"]
+atlas = ExtResource("drift")
+region = Rect2(576, 576, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_45"]
+atlas = ExtResource("drift")
+region = Rect2(720, 576, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_46"]
+atlas = ExtResource("drift")
+region = Rect2(864, 576, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_47"]
+atlas = ExtResource("drift")
+region = Rect2(1008, 576, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_48"]
+atlas = ExtResource("drift")
+region = Rect2(1152, 576, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_49"]
+atlas = ExtResource("drift")
+region = Rect2(1296, 576, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_50"]
+atlas = ExtResource("drift")
+region = Rect2(0, 720, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_51"]
+atlas = ExtResource("drift")
+region = Rect2(144, 720, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_52"]
+atlas = ExtResource("drift")
+region = Rect2(288, 720, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_53"]
+atlas = ExtResource("drift")
+region = Rect2(432, 720, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_54"]
+atlas = ExtResource("drift")
+region = Rect2(576, 720, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_55"]
+atlas = ExtResource("drift")
+region = Rect2(720, 720, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_56"]
+atlas = ExtResource("drift")
+region = Rect2(864, 720, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_57"]
+atlas = ExtResource("drift")
+region = Rect2(1008, 720, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_58"]
+atlas = ExtResource("drift")
+region = Rect2(1152, 720, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_59"]
+atlas = ExtResource("drift")
+region = Rect2(1296, 720, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_60"]
+atlas = ExtResource("drift")
+region = Rect2(0, 864, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_61"]
+atlas = ExtResource("drift")
+region = Rect2(144, 864, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_62"]
+atlas = ExtResource("drift")
+region = Rect2(288, 864, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_63"]
+atlas = ExtResource("drift")
+region = Rect2(432, 864, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_64"]
+atlas = ExtResource("drift")
+region = Rect2(576, 864, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_65"]
+atlas = ExtResource("drift")
+region = Rect2(720, 864, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_66"]
+atlas = ExtResource("drift")
+region = Rect2(864, 864, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_67"]
+atlas = ExtResource("drift")
+region = Rect2(1008, 864, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_68"]
+atlas = ExtResource("drift")
+region = Rect2(1152, 864, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_69"]
+atlas = ExtResource("drift")
+region = Rect2(1296, 864, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_70"]
+atlas = ExtResource("drift")
+region = Rect2(0, 1008, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_71"]
+atlas = ExtResource("drift")
+region = Rect2(144, 1008, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_72"]
+atlas = ExtResource("drift")
+region = Rect2(288, 1008, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_73"]
+atlas = ExtResource("drift")
+region = Rect2(432, 1008, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_74"]
+atlas = ExtResource("drift")
+region = Rect2(576, 1008, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_75"]
+atlas = ExtResource("drift")
+region = Rect2(720, 1008, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_76"]
+atlas = ExtResource("drift")
+region = Rect2(864, 1008, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_77"]
+atlas = ExtResource("drift")
+region = Rect2(1008, 1008, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_78"]
+atlas = ExtResource("drift")
+region = Rect2(1152, 1008, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_79"]
+atlas = ExtResource("drift")
+region = Rect2(1296, 1008, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_80"]
+atlas = ExtResource("drift")
+region = Rect2(0, 1152, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_81"]
+atlas = ExtResource("drift")
+region = Rect2(144, 1152, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_82"]
+atlas = ExtResource("drift")
+region = Rect2(288, 1152, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_83"]
+atlas = ExtResource("drift")
+region = Rect2(432, 1152, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_84"]
+atlas = ExtResource("drift")
+region = Rect2(576, 1152, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_85"]
+atlas = ExtResource("drift")
+region = Rect2(720, 1152, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_86"]
+atlas = ExtResource("drift")
+region = Rect2(864, 1152, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_87"]
+atlas = ExtResource("drift")
+region = Rect2(1008, 1152, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_88"]
+atlas = ExtResource("drift")
+region = Rect2(1152, 1152, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_89"]
+atlas = ExtResource("drift")
+region = Rect2(1296, 1152, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_90"]
+atlas = ExtResource("drift")
+region = Rect2(0, 1296, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_91"]
+atlas = ExtResource("drift")
+region = Rect2(144, 1296, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_92"]
+atlas = ExtResource("drift")
+region = Rect2(288, 1296, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_93"]
+atlas = ExtResource("drift")
+region = Rect2(432, 1296, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_94"]
+atlas = ExtResource("drift")
+region = Rect2(576, 1296, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="drift_95"]
+atlas = ExtResource("drift")
+region = Rect2(720, 1296, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_0"]
+atlas = ExtResource("swell")
+region = Rect2(0, 0, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_1"]
+atlas = ExtResource("swell")
+region = Rect2(144, 0, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_2"]
+atlas = ExtResource("swell")
+region = Rect2(288, 0, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_3"]
+atlas = ExtResource("swell")
+region = Rect2(432, 0, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_4"]
+atlas = ExtResource("swell")
+region = Rect2(576, 0, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_5"]
+atlas = ExtResource("swell")
+region = Rect2(720, 0, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_6"]
+atlas = ExtResource("swell")
+region = Rect2(0, 144, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_7"]
+atlas = ExtResource("swell")
+region = Rect2(144, 144, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_8"]
+atlas = ExtResource("swell")
+region = Rect2(288, 144, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_9"]
+atlas = ExtResource("swell")
+region = Rect2(432, 144, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_10"]
+atlas = ExtResource("swell")
+region = Rect2(576, 144, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_11"]
+atlas = ExtResource("swell")
+region = Rect2(720, 144, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_12"]
+atlas = ExtResource("swell")
+region = Rect2(0, 288, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_13"]
+atlas = ExtResource("swell")
+region = Rect2(144, 288, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_14"]
+atlas = ExtResource("swell")
+region = Rect2(288, 288, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_15"]
+atlas = ExtResource("swell")
+region = Rect2(432, 288, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_16"]
+atlas = ExtResource("swell")
+region = Rect2(576, 288, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_17"]
+atlas = ExtResource("swell")
+region = Rect2(720, 288, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_18"]
+atlas = ExtResource("swell")
+region = Rect2(0, 432, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_19"]
+atlas = ExtResource("swell")
+region = Rect2(144, 432, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_20"]
+atlas = ExtResource("swell")
+region = Rect2(288, 432, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_21"]
+atlas = ExtResource("swell")
+region = Rect2(432, 432, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_22"]
+atlas = ExtResource("swell")
+region = Rect2(576, 432, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_23"]
+atlas = ExtResource("swell")
+region = Rect2(720, 432, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_24"]
+atlas = ExtResource("swell")
+region = Rect2(0, 576, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_25"]
+atlas = ExtResource("swell")
+region = Rect2(144, 576, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_26"]
+atlas = ExtResource("swell")
+region = Rect2(288, 576, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_27"]
+atlas = ExtResource("swell")
+region = Rect2(432, 576, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_28"]
+atlas = ExtResource("swell")
+region = Rect2(576, 576, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_29"]
+atlas = ExtResource("swell")
+region = Rect2(720, 576, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_30"]
+atlas = ExtResource("swell")
+region = Rect2(0, 720, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_31"]
+atlas = ExtResource("swell")
+region = Rect2(144, 720, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_32"]
+atlas = ExtResource("swell")
+region = Rect2(288, 720, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_33"]
+atlas = ExtResource("swell")
+region = Rect2(432, 720, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_34"]
+atlas = ExtResource("swell")
+region = Rect2(576, 720, 144, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="swell_35"]
+atlas = ExtResource("swell")
+region = Rect2(720, 720, 144, 144)
+filter_clip = true
+
+[resource]
+animations = [{
+"frames": [{"duration": 1.0, "texture": SubResource("drift_0")},
+{"duration": 1.0, "texture": SubResource("drift_1")},
+{"duration": 1.0, "texture": SubResource("drift_2")},
+{"duration": 1.0, "texture": SubResource("drift_3")},
+{"duration": 1.0, "texture": SubResource("drift_4")},
+{"duration": 1.0, "texture": SubResource("drift_5")},
+{"duration": 1.0, "texture": SubResource("drift_6")},
+{"duration": 1.0, "texture": SubResource("drift_7")},
+{"duration": 1.0, "texture": SubResource("drift_8")},
+{"duration": 1.0, "texture": SubResource("drift_9")},
+{"duration": 1.0, "texture": SubResource("drift_10")},
+{"duration": 1.0, "texture": SubResource("drift_11")},
+{"duration": 1.0, "texture": SubResource("drift_12")},
+{"duration": 1.0, "texture": SubResource("drift_13")},
+{"duration": 1.0, "texture": SubResource("drift_14")},
+{"duration": 1.0, "texture": SubResource("drift_15")},
+{"duration": 1.0, "texture": SubResource("drift_16")},
+{"duration": 1.0, "texture": SubResource("drift_17")},
+{"duration": 1.0, "texture": SubResource("drift_18")},
+{"duration": 1.0, "texture": SubResource("drift_19")},
+{"duration": 1.0, "texture": SubResource("drift_20")},
+{"duration": 1.0, "texture": SubResource("drift_21")},
+{"duration": 1.0, "texture": SubResource("drift_22")},
+{"duration": 1.0, "texture": SubResource("drift_23")},
+{"duration": 1.0, "texture": SubResource("drift_24")},
+{"duration": 1.0, "texture": SubResource("drift_25")},
+{"duration": 1.0, "texture": SubResource("drift_26")},
+{"duration": 1.0, "texture": SubResource("drift_27")},
+{"duration": 1.0, "texture": SubResource("drift_28")},
+{"duration": 1.0, "texture": SubResource("drift_29")},
+{"duration": 1.0, "texture": SubResource("drift_30")},
+{"duration": 1.0, "texture": SubResource("drift_31")},
+{"duration": 1.0, "texture": SubResource("drift_32")},
+{"duration": 1.0, "texture": SubResource("drift_33")},
+{"duration": 1.0, "texture": SubResource("drift_34")},
+{"duration": 1.0, "texture": SubResource("drift_35")},
+{"duration": 1.0, "texture": SubResource("drift_36")},
+{"duration": 1.0, "texture": SubResource("drift_37")},
+{"duration": 1.0, "texture": SubResource("drift_38")},
+{"duration": 1.0, "texture": SubResource("drift_39")},
+{"duration": 1.0, "texture": SubResource("drift_40")},
+{"duration": 1.0, "texture": SubResource("drift_41")},
+{"duration": 1.0, "texture": SubResource("drift_42")},
+{"duration": 1.0, "texture": SubResource("drift_43")},
+{"duration": 1.0, "texture": SubResource("drift_44")},
+{"duration": 1.0, "texture": SubResource("drift_45")},
+{"duration": 1.0, "texture": SubResource("drift_46")},
+{"duration": 1.0, "texture": SubResource("drift_47")},
+{"duration": 1.0, "texture": SubResource("drift_48")},
+{"duration": 1.0, "texture": SubResource("drift_49")},
+{"duration": 1.0, "texture": SubResource("drift_50")},
+{"duration": 1.0, "texture": SubResource("drift_51")},
+{"duration": 1.0, "texture": SubResource("drift_52")},
+{"duration": 1.0, "texture": SubResource("drift_53")},
+{"duration": 1.0, "texture": SubResource("drift_54")},
+{"duration": 1.0, "texture": SubResource("drift_55")},
+{"duration": 1.0, "texture": SubResource("drift_56")},
+{"duration": 1.0, "texture": SubResource("drift_57")},
+{"duration": 1.0, "texture": SubResource("drift_58")},
+{"duration": 1.0, "texture": SubResource("drift_59")},
+{"duration": 1.0, "texture": SubResource("drift_60")},
+{"duration": 1.0, "texture": SubResource("drift_61")},
+{"duration": 1.0, "texture": SubResource("drift_62")},
+{"duration": 1.0, "texture": SubResource("drift_63")},
+{"duration": 1.0, "texture": SubResource("drift_64")},
+{"duration": 1.0, "texture": SubResource("drift_65")},
+{"duration": 1.0, "texture": SubResource("drift_66")},
+{"duration": 1.0, "texture": SubResource("drift_67")},
+{"duration": 1.0, "texture": SubResource("drift_68")},
+{"duration": 1.0, "texture": SubResource("drift_69")},
+{"duration": 1.0, "texture": SubResource("drift_70")},
+{"duration": 1.0, "texture": SubResource("drift_71")},
+{"duration": 1.0, "texture": SubResource("drift_72")},
+{"duration": 1.0, "texture": SubResource("drift_73")},
+{"duration": 1.0, "texture": SubResource("drift_74")},
+{"duration": 1.0, "texture": SubResource("drift_75")},
+{"duration": 1.0, "texture": SubResource("drift_76")},
+{"duration": 1.0, "texture": SubResource("drift_77")},
+{"duration": 1.0, "texture": SubResource("drift_78")},
+{"duration": 1.0, "texture": SubResource("drift_79")},
+{"duration": 1.0, "texture": SubResource("drift_80")},
+{"duration": 1.0, "texture": SubResource("drift_81")},
+{"duration": 1.0, "texture": SubResource("drift_82")},
+{"duration": 1.0, "texture": SubResource("drift_83")},
+{"duration": 1.0, "texture": SubResource("drift_84")},
+{"duration": 1.0, "texture": SubResource("drift_85")},
+{"duration": 1.0, "texture": SubResource("drift_86")},
+{"duration": 1.0, "texture": SubResource("drift_87")},
+{"duration": 1.0, "texture": SubResource("drift_88")},
+{"duration": 1.0, "texture": SubResource("drift_89")},
+{"duration": 1.0, "texture": SubResource("drift_90")},
+{"duration": 1.0, "texture": SubResource("drift_91")},
+{"duration": 1.0, "texture": SubResource("drift_92")},
+{"duration": 1.0, "texture": SubResource("drift_93")},
+{"duration": 1.0, "texture": SubResource("drift_94")},
+{"duration": 1.0, "texture": SubResource("drift_95")}],
+"loop": true,
+"name": &"drift",
+"speed": 60.00000000
+}, {
+"frames": [{"duration": 1.0, "texture": SubResource("swell_0")},
+{"duration": 1.0, "texture": SubResource("swell_1")},
+{"duration": 1.0, "texture": SubResource("swell_2")},
+{"duration": 1.0, "texture": SubResource("swell_3")},
+{"duration": 1.0, "texture": SubResource("swell_4")},
+{"duration": 1.0, "texture": SubResource("swell_5")},
+{"duration": 1.0, "texture": SubResource("swell_6")},
+{"duration": 1.0, "texture": SubResource("swell_7")},
+{"duration": 1.0, "texture": SubResource("swell_8")},
+{"duration": 1.0, "texture": SubResource("swell_9")},
+{"duration": 1.0, "texture": SubResource("swell_10")},
+{"duration": 1.0, "texture": SubResource("swell_11")},
+{"duration": 1.0, "texture": SubResource("swell_12")},
+{"duration": 1.0, "texture": SubResource("swell_13")},
+{"duration": 1.0, "texture": SubResource("swell_14")},
+{"duration": 1.0, "texture": SubResource("swell_15")},
+{"duration": 1.0, "texture": SubResource("swell_16")},
+{"duration": 1.0, "texture": SubResource("swell_17")},
+{"duration": 1.0, "texture": SubResource("swell_18")},
+{"duration": 1.0, "texture": SubResource("swell_19")},
+{"duration": 1.0, "texture": SubResource("swell_20")},
+{"duration": 1.0, "texture": SubResource("swell_21")},
+{"duration": 1.0, "texture": SubResource("swell_22")},
+{"duration": 1.0, "texture": SubResource("swell_23")},
+{"duration": 1.0, "texture": SubResource("swell_24")},
+{"duration": 1.0, "texture": SubResource("swell_25")},
+{"duration": 1.0, "texture": SubResource("swell_26")},
+{"duration": 1.0, "texture": SubResource("swell_27")},
+{"duration": 1.0, "texture": SubResource("swell_28")},
+{"duration": 1.0, "texture": SubResource("swell_29")},
+{"duration": 1.0, "texture": SubResource("swell_30")},
+{"duration": 1.0, "texture": SubResource("swell_31")},
+{"duration": 1.0, "texture": SubResource("swell_32")},
+{"duration": 1.0, "texture": SubResource("swell_33")},
+{"duration": 1.0, "texture": SubResource("swell_34")},
+{"duration": 1.0, "texture": SubResource("swell_35")}],
+"loop": false,
+"name": &"swell",
+"speed": 60.00000000
+}]

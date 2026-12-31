@@ -1,0 +1,640 @@
+{
+  "version": 1,
+  "forward": "+X",
+  "units": "pixels, seconds",
+  "actors": {
+    "amoeba": {
+      "label": "Amoeba",
+      "group": "Cell",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        128,
+        128
+      ],
+      "scale": 1,
+      "clips": {
+        "rest": {
+          "file": "sprites/amoeba/rest.png",
+          "columns": 10,
+          "rows": 10,
+          "frames": 96,
+          "seconds": 1.6,
+          "loop": true,
+          "fps": 60
+        },
+        "swim": {
+          "file": "sprites/amoeba/swim.png",
+          "columns": 10,
+          "rows": 10,
+          "frames": 96,
+          "seconds": 1.6,
+          "loop": true,
+          "fps": 60
+        },
+        "burst": {
+          "file": "sprites/amoeba/burst.png",
+          "columns": 4,
+          "rows": 3,
+          "frames": 11,
+          "seconds": 0.18,
+          "loop": false,
+          "fps": 61.11111111
+        },
+        "gulp": {
+          "file": "sprites/amoeba/gulp.png",
+          "columns": 5,
+          "rows": 5,
+          "frames": 24,
+          "seconds": 0.4,
+          "loop": false,
+          "fps": 60
+        },
+        "hurt": {
+          "file": "sprites/amoeba/hurt.png",
+          "columns": 5,
+          "rows": 4,
+          "frames": 18,
+          "seconds": 0.3,
+          "loop": false,
+          "fps": 60
+        }
+      }
+    },
+    "harpoon": {
+      "label": "Harpoon",
+      "group": "Cell",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        128,
+        128
+      ],
+      "scale": 1,
+      "clips": {
+        "rest": {
+          "file": "sprites/harpoon/rest.png",
+          "columns": 10,
+          "rows": 10,
+          "frames": 96,
+          "seconds": 1.6,
+          "loop": true,
+          "fps": 60
+        },
+        "swim": {
+          "file": "sprites/harpoon/swim.png",
+          "columns": 10,
+          "rows": 10,
+          "frames": 96,
+          "seconds": 1.6,
+          "loop": true,
+          "fps": 60
+        },
+        "burst": {
+          "file": "sprites/harpoon/burst.png",
+          "columns": 4,
+          "rows": 3,
+          "frames": 11,
+          "seconds": 0.18,
+          "loop": false,
+          "fps": 61.11111111
+        },
+        "gulp": {
+          "file": "sprites/harpoon/gulp.png",
+          "columns": 5,
+          "rows": 5,
+          "frames": 24,
+          "seconds": 0.4,
+          "loop": false,
+          "fps": 60
+        },
+        "hurt": {
+          "file": "sprites/harpoon/hurt.png",
+          "columns": 5,
+          "rows": 4,
+          "frames": 18,
+          "seconds": 0.3,
+          "loop": false,
+          "fps": 60
+        }
+      }
+    },
+    "stomach": {
+      "label": "Stomach",
+      "group": "Cell",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        128,
+        128
+      ],
+      "scale": 1,
+      "clips": {
+        "rest": {
+          "file": "sprites/stomach/rest.png",
+          "columns": 10,
+          "rows": 10,
+          "frames": 96,
+          "seconds": 1.6,
+          "loop": true,
+          "fps": 60
+        },
+        "swim": {
+          "file": "sprites/stomach/swim.png",
+          "columns": 10,
+          "rows": 10,
+          "frames": 96,
+          "seconds": 1.6,
+          "loop": true,
+          "fps": 60
+        },
+        "burst": {
+          "file": "sprites/stomach/burst.png",
+          "columns": 4,
+          "rows": 3,
+          "frames": 11,
+          "seconds": 0.18,
+          "loop": false,
+          "fps": 61.11111111
+        },
+        "gulp": {
+          "file": "sprites/stomach/gulp.png",
+          "columns": 5,
+          "rows": 5,
+          "frames": 24,
+          "seconds": 0.4,
+          "loop": false,
+          "fps": 60
+        },
+        "hurt": {
+          "file": "sprites/stomach/hurt.png",
+          "columns": 5,
+          "rows": 4,
+          "frames": 18,
+          "seconds": 0.3,
+          "loop": false,
+          "fps": 60
+        }
+      }
+    },
+    "colony": {
+      "label": "Colony",
+      "group": "Cell",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        128,
+        128
+      ],
+      "scale": 1,
+      "clips": {
+        "rest": {
+          "file": "sprites/colony/rest.png",
+          "columns": 10,
+          "rows": 10,
+          "frames": 96,
+          "seconds": 1.6,
+          "loop": true,
+          "fps": 60
+        },
+        "swim": {
+          "file": "sprites/colony/swim.png",
+          "columns": 10,
+          "rows": 10,
+          "frames": 96,
+          "seconds": 1.6,
+          "loop": true,
+          "fps": 60
+        },
+        "burst": {
+          "file": "sprites/colony/burst.png",
+          "columns": 4,
+          "rows": 3,
+          "frames": 11,
+          "seconds": 0.18,
+          "loop": false,
+          "fps": 61.11111111
+        },
+        "gulp": {
+          "file": "sprites/colony/gulp.png",
+          "columns": 5,
+          "rows": 5,
+          "frames": 24,
+          "seconds": 0.4,
+          "loop": false,
+          "fps": 60
+        },
+        "hurt": {
+          "file": "sprites/colony/hurt.png",
+          "columns": 5,
+          "rows": 4,
+          "frames": 18,
+          "seconds": 0.3,
+          "loop": false,
+          "fps": 60
+        }
+      }
+    },
+    "rod": {
+      "label": "Rod swarm",
+      "group": "Pond",
+      "size": [
+        128,
+        128
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "scale": 0.74,
+      "clips": {
+        "swim": {
+          "file": "sprites/rod/swim.png",
+          "columns": 7,
+          "rows": 7,
+          "frames": 48,
+          "seconds": 0.8,
+          "loop": true,
+          "fps": 60
+        }
+      }
+    },
+    "hook": {
+      "label": "Hook virus",
+      "group": "Pond",
+      "size": [
+        144,
+        144
+      ],
+      "pivot": [
+        72,
+        72
+      ],
+      "scale": 0.72,
+      "clips": {
+        "drift": {
+          "file": "sprites/hook/drift.png",
+          "columns": 10,
+          "rows": 10,
+          "frames": 96,
+          "seconds": 1.6,
+          "loop": true,
+          "fps": 60
+        },
+        "latch": {
+          "file": "sprites/hook/latch.png",
+          "columns": 6,
+          "rows": 5,
+          "frames": 30,
+          "seconds": 0.5,
+          "loop": false,
+          "fps": 60
+        }
+      }
+    },
+    "lancer": {
+      "label": "Lancer",
+      "group": "Pond",
+      "size": [
+        160,
+        128
+      ],
+      "pivot": [
+        80,
+        64
+      ],
+      "scale": 0.9,
+      "clips": {
+        "swim": {
+          "file": "sprites/lancer/swim.png",
+          "columns": 9,
+          "rows": 11,
+          "frames": 96,
+          "seconds": 1.6,
+          "loop": true,
+          "fps": 60
+        },
+        "charge": {
+          "file": "sprites/lancer/charge.png",
+          "columns": 7,
+          "rows": 7,
+          "frames": 48,
+          "seconds": 0.8,
+          "loop": false,
+          "fps": 60
+        }
+      }
+    },
+    "thorn": {
+      "label": "Thorn wheel",
+      "group": "Pond",
+      "size": [
+        144,
+        144
+      ],
+      "pivot": [
+        72,
+        72
+      ],
+      "scale": 0.78,
+      "clips": {
+        "spin": {
+          "file": "sprites/thorn/spin.png",
+          "columns": 10,
+          "rows": 10,
+          "frames": 96,
+          "seconds": 1.6,
+          "loop": true,
+          "fps": 60
+        },
+        "fold": {
+          "file": "sprites/thorn/fold.png",
+          "columns": 12,
+          "rows": 12,
+          "frames": 144,
+          "seconds": 2.4,
+          "loop": false,
+          "fps": 60
+        }
+      }
+    },
+    "whisker": {
+      "label": "Whisker",
+      "group": "Pond",
+      "size": [
+        144,
+        144
+      ],
+      "pivot": [
+        72,
+        72
+      ],
+      "scale": 0.74,
+      "clips": {
+        "forage": {
+          "file": "sprites/whisker/forage.png",
+          "columns": 10,
+          "rows": 10,
+          "frames": 96,
+          "seconds": 1.6,
+          "loop": true,
+          "fps": 60
+        },
+        "pull": {
+          "file": "sprites/whisker/pull.png",
+          "columns": 6,
+          "rows": 6,
+          "frames": 36,
+          "seconds": 0.6,
+          "loop": false,
+          "fps": 60
+        }
+      }
+    },
+    "ink": {
+      "label": "Ink sac",
+      "group": "Pond",
+      "size": [
+        144,
+        144
+      ],
+      "pivot": [
+        72,
+        72
+      ],
+      "scale": 0.73,
+      "clips": {
+        "drift": {
+          "file": "sprites/ink/drift.png",
+          "columns": 10,
+          "rows": 10,
+          "frames": 96,
+          "seconds": 1.6,
+          "loop": true,
+          "fps": 60
+        },
+        "swell": {
+          "file": "sprites/ink/swell.png",
+          "columns": 6,
+          "rows": 6,
+          "frames": 36,
+          "seconds": 0.6,
+          "loop": false,
+          "fps": 60
+        }
+      }
+    },
+    "shield": {
+      "label": "Shieldback",
+      "group": "Pond",
+      "size": [
+        160,
+        144
+      ],
+      "pivot": [
+        80,
+        72
+      ],
+      "scale": 0.98,
+      "clips": {
+        "swim": {
+          "file": "sprites/shield/swim.png",
+          "columns": 10,
+          "rows": 10,
+          "frames": 96,
+          "seconds": 1.6,
+          "loop": true,
+          "fps": 60
+        },
+        "block": {
+          "file": "sprites/shield/block.png",
+          "columns": 6,
+          "rows": 5,
+          "frames": 30,
+          "seconds": 0.5,
+          "loop": false,
+          "fps": 60
+        }
+      }
+    },
+    "buds": {
+      "label": "Bud pair",
+      "group": "Pond",
+      "size": [
+        176,
+        144
+      ],
+      "pivot": [
+        88,
+        72
+      ],
+      "scale": 0.84,
+      "clips": {
+        "swim": {
+          "file": "sprites/buds/swim.png",
+          "columns": 9,
+          "rows": 11,
+          "frames": 96,
+          "seconds": 1.6,
+          "loop": true,
+          "fps": 60
+        },
+        "divide": {
+          "file": "sprites/buds/divide.png",
+          "columns": 7,
+          "rows": 7,
+          "frames": 48,
+          "seconds": 0.8,
+          "loop": false,
+          "fps": 60
+        }
+      }
+    },
+    "bellmouth": {
+      "label": "Bellmouth",
+      "group": "Predator",
+      "size": [
+        384,
+        256
+      ],
+      "pivot": [
+        192,
+        128
+      ],
+      "scale": 1.7,
+      "clips": {
+        "feed": {
+          "file": "sprites/bellmouth/feed.png",
+          "columns": 10,
+          "rows": 10,
+          "frames": 96,
+          "seconds": 1.6,
+          "loop": true,
+          "fps": 60
+        },
+        "windup": {
+          "file": "sprites/bellmouth/windup.png",
+          "columns": 10,
+          "rows": 9,
+          "frames": 90,
+          "seconds": 1.5,
+          "loop": false,
+          "fps": 60
+        }
+      }
+    },
+    "wheel": {
+      "label": "Feeding wheel",
+      "group": "Predator",
+      "size": [
+        160,
+        160
+      ],
+      "pivot": [
+        80,
+        80
+      ],
+      "scale": 1.7,
+      "clips": {
+        "spin": {
+          "file": "sprites/wheel/spin.png",
+          "columns": 10,
+          "rows": 10,
+          "frames": 96,
+          "seconds": 1.6,
+          "loop": true,
+          "fps": 60
+        },
+        "windup": {
+          "file": "sprites/wheel/windup.png",
+          "columns": 10,
+          "rows": 9,
+          "frames": 90,
+          "seconds": 1.5,
+          "loop": false,
+          "fps": 60
+        }
+      }
+    },
+    "biomass": {
+      "label": "Biomass",
+      "group": "Pond life",
+      "size": [
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        32
+      ],
+      "scale": 0.53,
+      "clips": {
+        "float": {
+          "file": "sprites/biomass/float.png",
+          "columns": 10,
+          "rows": 10,
+          "frames": 96,
+          "seconds": 1.6,
+          "loop": true,
+          "fps": 60
+        }
+      }
+    },
+    "dart": {
+      "label": "Dart",
+      "group": "Pond life",
+      "size": [
+        96,
+        64
+      ],
+      "pivot": [
+        48,
+        32
+      ],
+      "scale": 0.65,
+      "clips": {
+        "fly": {
+          "file": "sprites/dart/fly.png",
+          "columns": 4,
+          "rows": 6,
+          "frames": 24,
+          "seconds": 0.4,
+          "loop": true,
+          "fps": 60
+        }
+      }
+    },
+    "moss": {
+      "label": "Moss frond",
+      "group": "Pond life",
+      "size": [
+        256,
+        128
+      ],
+      "pivot": [
+        128,
+        64
+      ],
+      "scale": 1.28,
+      "clips": {
+        "sway": {
+          "file": "sprites/moss/sway.png",
+          "columns": 10,
+          "rows": 20,
+          "frames": 192,
+          "seconds": 3.2,
+          "loop": true,
+          "fps": 60
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1162 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/sprites/moss/sway.png" id="sway"]
+
+[sub_resource type="AtlasTexture" id="sway_0"]
+atlas = ExtResource("sway")
+region = Rect2(0, 0, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_1"]
+atlas = ExtResource("sway")
+region = Rect2(256, 0, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_2"]
+atlas = ExtResource("sway")
+region = Rect2(512, 0, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_3"]
+atlas = ExtResource("sway")
+region = Rect2(768, 0, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_4"]
+atlas = ExtResource("sway")
+region = Rect2(1024, 0, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_5"]
+atlas = ExtResource("sway")
+region = Rect2(1280, 0, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_6"]
+atlas = ExtResource("sway")
+region = Rect2(1536, 0, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_7"]
+atlas = ExtResource("sway")
+region = Rect2(1792, 0, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_8"]
+atlas = ExtResource("sway")
+region = Rect2(2048, 0, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_9"]
+atlas = ExtResource("sway")
+region = Rect2(2304, 0, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_10"]
+atlas = ExtResource("sway")
+region = Rect2(0, 128, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_11"]
+atlas = ExtResource("sway")
+region = Rect2(256, 128, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_12"]
+atlas = ExtResource("sway")
+region = Rect2(512, 128, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_13"]
+atlas = ExtResource("sway")
+region = Rect2(768, 128, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_14"]
+atlas = ExtResource("sway")
+region = Rect2(1024, 128, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_15"]
+atlas = ExtResource("sway")
+region = Rect2(1280, 128, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_16"]
+atlas = ExtResource("sway")
+region = Rect2(1536, 128, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_17"]
+atlas = ExtResource("sway")
+region = Rect2(1792, 128, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_18"]
+atlas = ExtResource("sway")
+region = Rect2(2048, 128, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_19"]
+atlas = ExtResource("sway")
+region = Rect2(2304, 128, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_20"]
+atlas = ExtResource("sway")
+region = Rect2(0, 256, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_21"]
+atlas = ExtResource("sway")
+region = Rect2(256, 256, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_22"]
+atlas = ExtResource("sway")
+region = Rect2(512, 256, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_23"]
+atlas = ExtResource("sway")
+region = Rect2(768, 256, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_24"]
+atlas = ExtResource("sway")
+region = Rect2(1024, 256, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_25"]
+atlas = ExtResource("sway")
+region = Rect2(1280, 256, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_26"]
+atlas = ExtResource("sway")
+region = Rect2(1536, 256, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_27"]
+atlas = ExtResource("sway")
+region = Rect2(1792, 256, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_28"]
+atlas = ExtResource("sway")
+region = Rect2(2048, 256, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_29"]
+atlas = ExtResource("sway")
+region = Rect2(2304, 256, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_30"]
+atlas = ExtResource("sway")
+region = Rect2(0, 384, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_31"]
+atlas = ExtResource("sway")
+region = Rect2(256, 384, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_32"]
+atlas = ExtResource("sway")
+region = Rect2(512, 384, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_33"]
+atlas = ExtResource("sway")
+region = Rect2(768, 384, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_34"]
+atlas = ExtResource("sway")
+region = Rect2(1024, 384, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_35"]
+atlas = ExtResource("sway")
+region = Rect2(1280, 384, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_36"]
+atlas = ExtResource("sway")
+region = Rect2(1536, 384, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_37"]
+atlas = ExtResource("sway")
+region = Rect2(1792, 384, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_38"]
+atlas = ExtResource("sway")
+region = Rect2(2048, 384, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_39"]
+atlas = ExtResource("sway")
+region = Rect2(2304, 384, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_40"]
+atlas = ExtResource("sway")
+region = Rect2(0, 512, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_41"]
+atlas = ExtResource("sway")
+region = Rect2(256, 512, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_42"]
+atlas = ExtResource("sway")
+region = Rect2(512, 512, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_43"]
+atlas = ExtResource("sway")
+region = Rect2(768, 512, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_44"]
+atlas = ExtResource("sway")
+region = Rect2(1024, 512, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_45"]
+atlas = ExtResource("sway")
+region = Rect2(1280, 512, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_46"]
+atlas = ExtResource("sway")
+region = Rect2(1536, 512, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_47"]
+atlas = ExtResource("sway")
+region = Rect2(1792, 512, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_48"]
+atlas = ExtResource("sway")
+region = Rect2(2048, 512, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_49"]
+atlas = ExtResource("sway")
+region = Rect2(2304, 512, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_50"]
+atlas = ExtResource("sway")
+region = Rect2(0, 640, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_51"]
+atlas = ExtResource("sway")
+region = Rect2(256, 640, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_52"]
+atlas = ExtResource("sway")
+region = Rect2(512, 640, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_53"]
+atlas = ExtResource("sway")
+region = Rect2(768, 640, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_54"]
+atlas = ExtResource("sway")
+region = Rect2(1024, 640, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_55"]
+atlas = ExtResource("sway")
+region = Rect2(1280, 640, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_56"]
+atlas = ExtResource("sway")
+region = Rect2(1536, 640, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_57"]
+atlas = ExtResource("sway")
+region = Rect2(1792, 640, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_58"]
+atlas = ExtResource("sway")
+region = Rect2(2048, 640, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_59"]
+atlas = ExtResource("sway")
+region = Rect2(2304, 640, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_60"]
+atlas = ExtResource("sway")
+region = Rect2(0, 768, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_61"]
+atlas = ExtResource("sway")
+region = Rect2(256, 768, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_62"]
+atlas = ExtResource("sway")
+region = Rect2(512, 768, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_63"]
+atlas = ExtResource("sway")
+region = Rect2(768, 768, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_64"]
+atlas = ExtResource("sway")
+region = Rect2(1024, 768, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_65"]
+atlas = ExtResource("sway")
+region = Rect2(1280, 768, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_66"]
+atlas = ExtResource("sway")
+region = Rect2(1536, 768, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_67"]
+atlas = ExtResource("sway")
+region = Rect2(1792, 768, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_68"]
+atlas = ExtResource("sway")
+region = Rect2(2048, 768, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_69"]
+atlas = ExtResource("sway")
+region = Rect2(2304, 768, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_70"]
+atlas = ExtResource("sway")
+region = Rect2(0, 896, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_71"]
+atlas = ExtResource("sway")
+region = Rect2(256, 896, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_72"]
+atlas = ExtResource("sway")
+region = Rect2(512, 896, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_73"]
+atlas = ExtResource("sway")
+region = Rect2(768, 896, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_74"]
+atlas = ExtResource("sway")
+region = Rect2(1024, 896, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_75"]
+atlas = ExtResource("sway")
+region = Rect2(1280, 896, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_76"]
+atlas = ExtResource("sway")
+region = Rect2(1536, 896, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_77"]
+atlas = ExtResource("sway")
+region = Rect2(1792, 896, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_78"]
+atlas = ExtResource("sway")
+region = Rect2(2048, 896, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_79"]
+atlas = ExtResource("sway")
+region = Rect2(2304, 896, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_80"]
+atlas = ExtResource("sway")
+region = Rect2(0, 1024, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_81"]
+atlas = ExtResource("sway")
+region = Rect2(256, 1024, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_82"]
+atlas = ExtResource("sway")
+region = Rect2(512, 1024, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_83"]
+atlas = ExtResource("sway")
+region = Rect2(768, 1024, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_84"]
+atlas = ExtResource("sway")
+region = Rect2(1024, 1024, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_85"]
+atlas = ExtResource("sway")
+region = Rect2(1280, 1024, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_86"]
+atlas = ExtResource("sway")
+region = Rect2(1536, 1024, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_87"]
+atlas = ExtResource("sway")
+region = Rect2(1792, 1024, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_88"]
+atlas = ExtResource("sway")
+region = Rect2(2048, 1024, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_89"]
+atlas = ExtResource("sway")
+region = Rect2(2304, 1024, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_90"]
+atlas = ExtResource("sway")
+region = Rect2(0, 1152, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_91"]
+atlas = ExtResource("sway")
+region = Rect2(256, 1152, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_92"]
+atlas = ExtResource("sway")
+region = Rect2(512, 1152, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_93"]
+atlas = ExtResource("sway")
+region = Rect2(768, 1152, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_94"]
+atlas = ExtResource("sway")
+region = Rect2(1024, 1152, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_95"]
+atlas = ExtResource("sway")
+region = Rect2(1280, 1152, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_96"]
+atlas = ExtResource("sway")
+region = Rect2(1536, 1152, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_97"]
+atlas = ExtResource("sway")
+region = Rect2(1792, 1152, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_98"]
+atlas = ExtResource("sway")
+region = Rect2(2048, 1152, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_99"]
+atlas = ExtResource("sway")
+region = Rect2(2304, 1152, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_100"]
+atlas = ExtResource("sway")
+region = Rect2(0, 1280, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_101"]
+atlas = ExtResource("sway")
+region = Rect2(256, 1280, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_102"]
+atlas = ExtResource("sway")
+region = Rect2(512, 1280, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_103"]
+atlas = ExtResource("sway")
+region = Rect2(768, 1280, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_104"]
+atlas = ExtResource("sway")
+region = Rect2(1024, 1280, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_105"]
+atlas = ExtResource("sway")
+region = Rect2(1280, 1280, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_106"]
+atlas = ExtResource("sway")
+region = Rect2(1536, 1280, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_107"]
+atlas = ExtResource("sway")
+region = Rect2(1792, 1280, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_108"]
+atlas = ExtResource("sway")
+region = Rect2(2048, 1280, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_109"]
+atlas = ExtResource("sway")
+region = Rect2(2304, 1280, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_110"]
+atlas = ExtResource("sway")
+region = Rect2(0, 1408, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_111"]
+atlas = ExtResource("sway")
+region = Rect2(256, 1408, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_112"]
+atlas = ExtResource("sway")
+region = Rect2(512, 1408, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_113"]
+atlas = ExtResource("sway")
+region = Rect2(768, 1408, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_114"]
+atlas = ExtResource("sway")
+region = Rect2(1024, 1408, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_115"]
+atlas = ExtResource("sway")
+region = Rect2(1280, 1408, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_116"]
+atlas = ExtResource("sway")
+region = Rect2(1536, 1408, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_117"]
+atlas = ExtResource("sway")
+region = Rect2(1792, 1408, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_118"]
+atlas = ExtResource("sway")
+region = Rect2(2048, 1408, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_119"]
+atlas = ExtResource("sway")
+region = Rect2(2304, 1408, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_120"]
+atlas = ExtResource("sway")
+region = Rect2(0, 1536, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_121"]
+atlas = ExtResource("sway")
+region = Rect2(256, 1536, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_122"]
+atlas = ExtResource("sway")
+region = Rect2(512, 1536, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_123"]
+atlas = ExtResource("sway")
+region = Rect2(768, 1536, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_124"]
+atlas = ExtResource("sway")
+region = Rect2(1024, 1536, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_125"]
+atlas = ExtResource("sway")
+region = Rect2(1280, 1536, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_126"]
+atlas = ExtResource("sway")
+region = Rect2(1536, 1536, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_127"]
+atlas = ExtResource("sway")
+region = Rect2(1792, 1536, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_128"]
+atlas = ExtResource("sway")
+region = Rect2(2048, 1536, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_129"]
+atlas = ExtResource("sway")
+region = Rect2(2304, 1536, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_130"]
+atlas = ExtResource("sway")
+region = Rect2(0, 1664, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_131"]
+atlas = ExtResource("sway")
+region = Rect2(256, 1664, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_132"]
+atlas = ExtResource("sway")
+region = Rect2(512, 1664, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_133"]
+atlas = ExtResource("sway")
+region = Rect2(768, 1664, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_134"]
+atlas = ExtResource("sway")
+region = Rect2(1024, 1664, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_135"]
+atlas = ExtResource("sway")
+region = Rect2(1280, 1664, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_136"]
+atlas = ExtResource("sway")
+region = Rect2(1536, 1664, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_137"]
+atlas = ExtResource("sway")
+region = Rect2(1792, 1664, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_138"]
+atlas = ExtResource("sway")
+region = Rect2(2048, 1664, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_139"]
+atlas = ExtResource("sway")
+region = Rect2(2304, 1664, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_140"]
+atlas = ExtResource("sway")
+region = Rect2(0, 1792, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_141"]
+atlas = ExtResource("sway")
+region = Rect2(256, 1792, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_142"]
+atlas = ExtResource("sway")
+region = Rect2(512, 1792, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_143"]
+atlas = ExtResource("sway")
+region = Rect2(768, 1792, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_144"]
+atlas = ExtResource("sway")
+region = Rect2(1024, 1792, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_145"]
+atlas = ExtResource("sway")
+region = Rect2(1280, 1792, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_146"]
+atlas = ExtResource("sway")
+region = Rect2(1536, 1792, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_147"]
+atlas = ExtResource("sway")
+region = Rect2(1792, 1792, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_148"]
+atlas = ExtResource("sway")
+region = Rect2(2048, 1792, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_149"]
+atlas = ExtResource("sway")
+region = Rect2(2304, 1792, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_150"]
+atlas = ExtResource("sway")
+region = Rect2(0, 1920, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_151"]
+atlas = ExtResource("sway")
+region = Rect2(256, 1920, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_152"]
+atlas = ExtResource("sway")
+region = Rect2(512, 1920, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_153"]
+atlas = ExtResource("sway")
+region = Rect2(768, 1920, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_154"]
+atlas = ExtResource("sway")
+region = Rect2(1024, 1920, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_155"]
+atlas = ExtResource("sway")
+region = Rect2(1280, 1920, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_156"]
+atlas = ExtResource("sway")
+region = Rect2(1536, 1920, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_157"]
+atlas = ExtResource("sway")
+region = Rect2(1792, 1920, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_158"]
+atlas = ExtResource("sway")
+region = Rect2(2048, 1920, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_159"]
+atlas = ExtResource("sway")
+region = Rect2(2304, 1920, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_160"]
+atlas = ExtResource("sway")
+region = Rect2(0, 2048, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_161"]
+atlas = ExtResource("sway")
+region = Rect2(256, 2048, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_162"]
+atlas = ExtResource("sway")
+region = Rect2(512, 2048, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_163"]
+atlas = ExtResource("sway")
+region = Rect2(768, 2048, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_164"]
+atlas = ExtResource("sway")
+region = Rect2(1024, 2048, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_165"]
+atlas = ExtResource("sway")
+region = Rect2(1280, 2048, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_166"]
+atlas = ExtResource("sway")
+region = Rect2(1536, 2048, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_167"]
+atlas = ExtResource("sway")
+region = Rect2(1792, 2048, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_168"]
+atlas = ExtResource("sway")
+region = Rect2(2048, 2048, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_169"]
+atlas = ExtResource("sway")
+region = Rect2(2304, 2048, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_170"]
+atlas = ExtResource("sway")
+region = Rect2(0, 2176, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_171"]
+atlas = ExtResource("sway")
+region = Rect2(256, 2176, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_172"]
+atlas = ExtResource("sway")
+region = Rect2(512, 2176, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_173"]
+atlas = ExtResource("sway")
+region = Rect2(768, 2176, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_174"]
+atlas = ExtResource("sway")
+region = Rect2(1024, 2176, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_175"]
+atlas = ExtResource("sway")
+region = Rect2(1280, 2176, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_176"]
+atlas = ExtResource("sway")
+region = Rect2(1536, 2176, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_177"]
+atlas = ExtResource("sway")
+region = Rect2(1792, 2176, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_178"]
+atlas = ExtResource("sway")
+region = Rect2(2048, 2176, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_179"]
+atlas = ExtResource("sway")
+region = Rect2(2304, 2176, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_180"]
+atlas = ExtResource("sway")
+region = Rect2(0, 2304, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_181"]
+atlas = ExtResource("sway")
+region = Rect2(256, 2304, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_182"]
+atlas = ExtResource("sway")
+region = Rect2(512, 2304, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_183"]
+atlas = ExtResource("sway")
+region = Rect2(768, 2304, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_184"]
+atlas = ExtResource("sway")
+region = Rect2(1024, 2304, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_185"]
+atlas = ExtResource("sway")
+region = Rect2(1280, 2304, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_186"]
+atlas = ExtResource("sway")
+region = Rect2(1536, 2304, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_187"]
+atlas = ExtResource("sway")
+region = Rect2(1792, 2304, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_188"]
+atlas = ExtResource("sway")
+region = Rect2(2048, 2304, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_189"]
+atlas = ExtResource("sway")
+region = Rect2(2304, 2304, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_190"]
+atlas = ExtResource("sway")
+region = Rect2(0, 2432, 256, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="sway_191"]
+atlas = ExtResource("sway")
+region = Rect2(256, 2432, 256, 128)
+filter_clip = true
+
+[resource]
+animations = [{
+"frames": [{"duration": 1.0, "texture": SubResource("sway_0")},
+{"duration": 1.0, "texture": SubResource("sway_1")},
+{"duration": 1.0, "texture": SubResource("sway_2")},
+{"duration": 1.0, "texture": SubResource("sway_3")},
+{"duration": 1.0, "texture": SubResource("sway_4")},
+{"duration": 1.0, "texture": SubResource("sway_5")},
+{"duration": 1.0, "texture": SubResource("sway_6")},
+{"duration": 1.0, "texture": SubResource("sway_7")},
+{"duration": 1.0, "texture": SubResource("sway_8")},
+{"duration": 1.0, "texture": SubResource("sway_9")},
+{"duration": 1.0, "texture": SubResource("sway_10")},
+{"duration": 1.0, "texture": SubResource("sway_11")},
+{"duration": 1.0, "texture": SubResource("sway_12")},
+{"duration": 1.0, "texture": SubResource("sway_13")},
+{"duration": 1.0, "texture": SubResource("sway_14")},
+{"duration": 1.0, "texture": SubResource("sway_15")},
+{"duration": 1.0, "texture": SubResource("sway_16")},
+{"duration": 1.0, "texture": SubResource("sway_17")},
+{"duration": 1.0, "texture": SubResource("sway_18")},
+{"duration": 1.0, "texture": SubResource("sway_19")},
+{"duration": 1.0, "texture": SubResource("sway_20")},
+{"duration": 1.0, "texture": SubResource("sway_21")},
+{"duration": 1.0, "texture": SubResource("sway_22")},
+{"duration": 1.0, "texture": SubResource("sway_23")},
+{"duration": 1.0, "texture": SubResource("sway_24")},
+{"duration": 1.0, "texture": SubResource("sway_25")},
+{"duration": 1.0, "texture": SubResource("sway_26")},
+{"duration": 1.0, "texture": SubResource("sway_27")},
+{"duration": 1.0, "texture": SubResource("sway_28")},
+{"duration": 1.0, "texture": SubResource("sway_29")},
+{"duration": 1.0, "texture": SubResource("sway_30")},
+{"duration": 1.0, "texture": SubResource("sway_31")},
+{"duration": 1.0, "texture": SubResource("sway_32")},
+{"duration": 1.0, "texture": SubResource("sway_33")},
+{"duration": 1.0, "texture": SubResource("sway_34")},
+{"duration": 1.0, "texture": SubResource("sway_35")},
+{"duration": 1.0, "texture": SubResource("sway_36")},
+{"duration": 1.0, "texture": SubResource("sway_37")},
+{"duration": 1.0, "texture": SubResource("sway_38")},
+{"duration": 1.0, "texture": SubResource("sway_39")},
+{"duration": 1.0, "texture": SubResource("sway_40")},
+{"duration": 1.0, "texture": SubResource("sway_41")},
+{"duration": 1.0, "texture": SubResource("sway_42")},
+{"duration": 1.0, "texture": SubResource("sway_43")},
+{"duration": 1.0, "texture": SubResource("sway_44")},
+{"duration": 1.0, "texture": SubResource("sway_45")},
+{"duration": 1.0, "texture": SubResource("sway_46")},
+{"duration": 1.0, "texture": SubResource("sway_47")},
+{"duration": 1.0, "texture": SubResource("sway_48")},
+{"duration": 1.0, "texture": SubResource("sway_49")},
+{"duration": 1.0, "texture": SubResource("sway_50")},
+{"duration": 1.0, "texture": SubResource("sway_51")},
+{"duration": 1.0, "texture": SubResource("sway_52")},
+{"duration": 1.0, "texture": SubResource("sway_53")},
+{"duration": 1.0, "texture": SubResource("sway_54")},
+{"duration": 1.0, "texture": SubResource("sway_55")},
+{"duration": 1.0, "texture": SubResource("sway_56")},
+{"duration": 1.0, "texture": SubResource("sway_57")},
+{"duration": 1.0, "texture": SubResource("sway_58")},
+{"duration": 1.0, "texture": SubResource("sway_59")},
+{"duration": 1.0, "texture": SubResource("sway_60")},
+{"duration": 1.0, "texture": SubResource("sway_61")},
+{"duration": 1.0, "texture": SubResource("sway_62")},
+{"duration": 1.0, "texture": SubResource("sway_63")},
+{"duration": 1.0, "texture": SubResource("sway_64")},
+{"duration": 1.0, "texture": SubResource("sway_65")},
+{"duration": 1.0, "texture": SubResource("sway_66")},
+{"duration": 1.0, "texture": SubResource("sway_67")},
+{"duration": 1.0, "texture": SubResource("sway_68")},
+{"duration": 1.0, "texture": SubResource("sway_69")},
+{"duration": 1.0, "texture": SubResource("sway_70")},
+{"duration": 1.0, "texture": SubResource("sway_71")},
+{"duration": 1.0, "texture": SubResource("sway_72")},
+{"duration": 1.0, "texture": SubResource("sway_73")},
+{"duration": 1.0, "texture": SubResource("sway_74")},
+{"duration": 1.0, "texture": SubResource("sway_75")},
+{"duration": 1.0, "texture": SubResource("sway_76")},
+{"duration": 1.0, "texture": SubResource("sway_77")},
+{"duration": 1.0, "texture": SubResource("sway_78")},
+{"duration": 1.0, "texture": SubResource("sway_79")},
+{"duration": 1.0, "texture": SubResource("sway_80")},
+{"duration": 1.0, "texture": SubResource("sway_81")},
+{"duration": 1.0, "texture": SubResource("sway_82")},
+{"duration": 1.0, "texture": SubResource("sway_83")},
+{"duration": 1.0, "texture": SubResource("sway_84")},
+{"duration": 1.0, "texture": SubResource("sway_85")},
+{"duration": 1.0, "texture": SubResource("sway_86")},
+{"duration": 1.0, "texture": SubResource("sway_87")},
+{"duration": 1.0, "texture": SubResource("sway_88")},
+{"duration": 1.0, "texture": SubResource("sway_89")},
+{"duration": 1.0, "texture": SubResource("sway_90")},
+{"duration": 1.0, "texture": SubResource("sway_91")},
+{"duration": 1.0, "texture": SubResource("sway_92")},
+{"duration": 1.0, "texture": SubResource("sway_93")},
+{"duration": 1.0, "texture": SubResource("sway_94")},
+{"duration": 1.0, "texture": SubResource("sway_95")},
+{"duration": 1.0, "texture": SubResource("sway_96")},
+{"duration": 1.0, "texture": SubResource("sway_97")},
+{"duration": 1.0, "texture": SubResource("sway_98")},
+{"duration": 1.0, "texture": SubResource("sway_99")},
+{"duration": 1.0, "texture": SubResource("sway_100")},
+{"duration": 1.0, "texture": SubResource("sway_101")},
+{"duration": 1.0, "texture": SubResource("sway_102")},
+{"duration": 1.0, "texture": SubResource("sway_103")},
+{"duration": 1.0, "texture": SubResource("sway_104")},
+{"duration": 1.0, "texture": SubResource("sway_105")},
+{"duration": 1.0, "texture": SubResource("sway_106")},
+{"duration": 1.0, "texture": SubResource("sway_107")},
+{"duration": 1.0, "texture": SubResource("sway_108")},
+{"duration": 1.0, "texture": SubResource("sway_109")},
+{"duration": 1.0, "texture": SubResource("sway_110")},
+{"duration": 1.0, "texture": SubResource("sway_111")},
+{"duration": 1.0, "texture": SubResource("sway_112")},
+{"duration": 1.0, "texture": SubResource("sway_113")},
+{"duration": 1.0, "texture": SubResource("sway_114")},
+{"duration": 1.0, "texture": SubResource("sway_115")},
+{"duration": 1.0, "texture": SubResource("sway_116")},
+{"duration": 1.0, "texture": SubResource("sway_117")},
+{"duration": 1.0, "texture": SubResource("sway_118")},
+{"duration": 1.0, "texture": SubResource("sway_119")},
+{"duration": 1.0, "texture": SubResource("sway_120")},
+{"duration": 1.0, "texture": SubResource("sway_121")},
+{"duration": 1.0, "texture": SubResource("sway_122")},
+{"duration": 1.0, "texture": SubResource("sway_123")},
+{"duration": 1.0, "texture": SubResource("sway_124")},
+{"duration": 1.0, "texture": SubResource("sway_125")},
+{"duration": 1.0, "texture": SubResource("sway_126")},
+{"duration": 1.0, "texture": SubResource("sway_127")},
+{"duration": 1.0, "texture": SubResource("sway_128")},
+{"duration": 1.0, "texture": SubResource("sway_129")},
+{"duration": 1.0, "texture": SubResource("sway_130")},
+{"duration": 1.0, "texture": SubResource("sway_131")},
+{"duration": 1.0, "texture": SubResource("sway_132")},
+{"duration": 1.0, "texture": SubResource("sway_133")},
+{"duration": 1.0, "texture": SubResource("sway_134")},
+{"duration": 1.0, "texture": SubResource("sway_135")},
+{"duration": 1.0, "texture": SubResource("sway_136")},
+{"duration": 1.0, "texture": SubResource("sway_137")},
+{"duration": 1.0, "texture": SubResource("sway_138")},
+{"duration": 1.0, "texture": SubResource("sway_139")},
+{"duration": 1.0, "texture": SubResource("sway_140")},
+{"duration": 1.0, "texture": SubResource("sway_141")},
+{"duration": 1.0, "texture": SubResource("sway_142")},
+{"duration": 1.0, "texture": SubResource("sway_143")},
+{"duration": 1.0, "texture": SubResource("sway_144")},
+{"duration": 1.0, "texture": SubResource("sway_145")},
+{"duration": 1.0, "texture": SubResource("sway_146")},
+{"duration": 1.0, "texture": SubResource("sway_147")},
+{"duration": 1.0, "texture": SubResource("sway_148")},
+{"duration": 1.0, "texture": SubResource("sway_149")},
+{"duration": 1.0, "texture": SubResource("sway_150")},
+{"duration": 1.0, "texture": SubResource("sway_151")},
+{"duration": 1.0, "texture": SubResource("sway_152")},
+{"duration": 1.0, "texture": SubResource("sway_153")},
+{"duration": 1.0, "texture": SubResource("sway_154")},
+{"duration": 1.0, "texture": SubResource("sway_155")},
+{"duration": 1.0, "texture": SubResource("sway_156")},
+{"duration": 1.0, "texture": SubResource("sway_157")},
+{"duration": 1.0, "texture": SubResource("sway_158")},
+{"duration": 1.0, "texture": SubResource("sway_159")},
+{"duration": 1.0, "texture": SubResource("sway_160")},
+{"duration": 1.0, "texture": SubResource("sway_161")},
+{"duration": 1.0, "texture": SubResource("sway_162")},
+{"duration": 1.0, "texture": SubResource("sway_163")},
+{"duration": 1.0, "texture": SubResource("sway_164")},
+{"duration": 1.0, "texture": SubResource("sway_165")},
+{"duration": 1.0, "texture": SubResource("sway_166")},
+{"duration": 1.0, "texture": SubResource("sway_167")},
+{"duration": 1.0, "texture": SubResource("sway_168")},
+{"duration": 1.0, "texture": SubResource("sway_169")},
+{"duration": 1.0, "texture": SubResource("sway_170")},
+{"duration": 1.0, "texture": SubResource("sway_171")},
+{"duration": 1.0, "texture": SubResource("sway_172")},
+{"duration": 1.0, "texture": SubResource("sway_173")},
+{"duration": 1.0, "texture": SubResource("sway_174")},
+{"duration": 1.0, "texture": SubResource("sway_175")},
+{"duration": 1.0, "texture": SubResource("sway_176")},
+{"duration": 1.0, "texture": SubResource("sway_177")},
+{"duration": 1.0, "texture": SubResource("sway_178")},
+{"duration": 1.0, "texture": SubResource("sway_179")},
+{"duration": 1.0, "texture": SubResource("sway_180")},
+{"duration": 1.0, "texture": SubResource("sway_181")},
+{"duration": 1.0, "texture": SubResource("sway_182")},
+{"duration": 1.0, "texture": SubResource("sway_183")},
+{"duration": 1.0, "texture": SubResource("sway_184")},
+{"duration": 1.0, "texture": SubResource("sway_185")},
+{"duration": 1.0, "texture": SubResource("sway_186")},
+{"duration": 1.0, "texture": SubResource("sway_187")},
+{"duration": 1.0, "texture": SubResource("sway_188")},
+{"duration": 1.0, "texture": SubResource("sway_189")},
+{"duration": 1.0, "texture": SubResource("sway_190")},
+{"duration": 1.0, "texture": SubResource("sway_191")}],
+"loop": true,
+"name": &"sway",
+"speed": 60.00000000
+}]

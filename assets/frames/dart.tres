@@ -1,0 +1,154 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/sprites/dart/fly.png" id="fly"]
+
+[sub_resource type="AtlasTexture" id="fly_0"]
+atlas = ExtResource("fly")
+region = Rect2(0, 0, 96, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fly_1"]
+atlas = ExtResource("fly")
+region = Rect2(96, 0, 96, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fly_2"]
+atlas = ExtResource("fly")
+region = Rect2(192, 0, 96, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fly_3"]
+atlas = ExtResource("fly")
+region = Rect2(288, 0, 96, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fly_4"]
+atlas = ExtResource("fly")
+region = Rect2(0, 64, 96, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fly_5"]
+atlas = ExtResource("fly")
+region = Rect2(96, 64, 96, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fly_6"]
+atlas = ExtResource("fly")
+region = Rect2(192, 64, 96, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fly_7"]
+atlas = ExtResource("fly")
+region = Rect2(288, 64, 96, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fly_8"]
+atlas = ExtResource("fly")
+region = Rect2(0, 128, 96, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fly_9"]
+atlas = ExtResource("fly")
+region = Rect2(96, 128, 96, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fly_10"]
+atlas = ExtResource("fly")
+region = Rect2(192, 128, 96, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fly_11"]
+atlas = ExtResource("fly")
+region = Rect2(288, 128, 96, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fly_12"]
+atlas = ExtResource("fly")
+region = Rect2(0, 192, 96, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fly_13"]
+atlas = ExtResource("fly")
+region = Rect2(96, 192, 96, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fly_14"]
+atlas = ExtResource("fly")
+region = Rect2(192, 192, 96, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fly_15"]
+atlas = ExtResource("fly")
+region = Rect2(288, 192, 96, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fly_16"]
+atlas = ExtResource("fly")
+region = Rect2(0, 256, 96, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fly_17"]
+atlas = ExtResource("fly")
+region = Rect2(96, 256, 96, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fly_18"]
+atlas = ExtResource("fly")
+region = Rect2(192, 256, 96, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fly_19"]
+atlas = ExtResource("fly")
+region = Rect2(288, 256, 96, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fly_20"]
+atlas = ExtResource("fly")
+region = Rect2(0, 320, 96, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fly_21"]
+atlas = ExtResource("fly")
+region = Rect2(96, 320, 96, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fly_22"]
+atlas = ExtResource("fly")
+region = Rect2(192, 320, 96, 64)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fly_23"]
+atlas = ExtResource("fly")
+region = Rect2(288, 320, 96, 64)
+filter_clip = true
+
+[resource]
+animations = [{
+"frames": [{"duration": 1.0, "texture": SubResource("fly_0")},
+{"duration": 1.0, "texture": SubResource("fly_1")},
+{"duration": 1.0, "texture": SubResource("fly_2")},
+{"duration": 1.0, "texture": SubResource("fly_3")},
+{"duration": 1.0, "texture": SubResource("fly_4")},
+{"duration": 1.0, "texture": SubResource("fly_5")},
+{"duration": 1.0, "texture": SubResource("fly_6")},
+{"duration": 1.0, "texture": SubResource("fly_7")},
+{"duration": 1.0, "texture": SubResource("fly_8")},
+{"duration": 1.0, "texture": SubResource("fly_9")},
+{"duration": 1.0, "texture": SubResource("fly_10")},
+{"duration": 1.0, "texture": SubResource("fly_11")},
+{"duration": 1.0, "texture": SubResource("fly_12")},
+{"duration": 1.0, "texture": SubResource("fly_13")},
+{"duration": 1.0, "texture": SubResource("fly_14")},
+{"duration": 1.0, "texture": SubResource("fly_15")},
+{"duration": 1.0, "texture": SubResource("fly_16")},
+{"duration": 1.0, "texture": SubResource("fly_17")},
+{"duration": 1.0, "texture": SubResource("fly_18")},
+{"duration": 1.0, "texture": SubResource("fly_19")},
+{"duration": 1.0, "texture": SubResource("fly_20")},
+{"duration": 1.0, "texture": SubResource("fly_21")},
+{"duration": 1.0, "texture": SubResource("fly_22")},
+{"duration": 1.0, "texture": SubResource("fly_23")}],
+"loop": true,
+"name": &"fly",
+"speed": 60.00000000
+}]

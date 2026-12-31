@@ -1,0 +1,4 @@
+.godot/
+tmp/
+node_modules/
+*.log

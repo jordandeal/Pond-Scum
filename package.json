@@ -1,0 +1,12 @@
+{
+  "name": "pond-scum-motion",
+  "private": true,
+  "scripts": {
+    "bake": "node tools/bake.cjs",
+    "test": "node tools/bake.cjs --check"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "0.1.100",
+    "pngjs": "7.0.0"
+  }
+}
